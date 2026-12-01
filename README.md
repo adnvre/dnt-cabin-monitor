@@ -52,6 +52,16 @@ Finn ID-en i URL-en på hyttesiden, f.eks. `https://hyttebestilling.dnt.no/hytte
 
 Legg også hytta til som avkrysningsboks i `.github/workflows/report.yml` (kopier en eksisterende `c<ID>`-blokk).
 
+## Lågøya
+
+Hyttene på [Lågøya](https://www.lagoya.no/) overvåkes av en egen workflow, **Lågøya Cabin Monitor** (`lagoya.py`). Den kjører også hvert 30. minutt, bruker de samme secrets og varsler om de samme nettene (helger og netter før helligdager). Tilstanden lagres i `lagoya_state.json`.
+
+lagoya.no har ikke noe åpent API. Skriptet henter ledigheten på samme måte som kalenderen på hyttesiden: via Next.js-handlingen `getCabinAvailability`, med stengte perioder fra `/api/blokkeringer`. ID-en til handlingen endres når siden publiseres på nytt, så den hentes fra sidens JavaScript ved hver kjøring. Hvis siden bygges om, kan skriptet slutte å virke. Da feiler workflowen med en tydelig melding.
+
+Legg til eller fjern hytter i `lagoya_cabins.json`. Slug-en står i URL-en, f.eks. `https://www.lagoya.no/hytte/dompa` → `dompa`.
+
+Test e-post: **Actions → Lågøya Cabin Monitor → Run workflow** med «Send kun en test-e-post» avkrysset.
+
 ## Oppsett
 
 1. Repoet bør være **offentlig**. Da er GitHub Actions-minutter gratis. Ingen hemmeligheter ligger i koden.

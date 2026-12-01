@@ -1,0 +1,21 @@
+[
+  {"slug": "dompa", "name": "Dompa"},
+  {"slug": "enern", "name": "Enern"},
+  {"slug": "fjellheim", "name": "Fjellheim"},
+  {"slug": "fjordglott", "name": "Fjordglott"},
+  {"slug": "furulund", "name": "Furulund"},
+  {"slug": "hogda", "name": "Høgda"},
+  {"slug": "hylla", "name": "Hylla"},
+  {"slug": "knausen", "name": "Knausen"},
+  {"slug": "makeskjaer", "name": "Makeskjær"},
+  {"slug": "nordnes", "name": "Nordnes"},
+  {"slug": "skrenten", "name": "Skrenten"},
+  {"slug": "sletta", "name": "Sletta"},
+  {"slug": "solhoy", "name": "Solhøy"},
+  {"slug": "steinroys", "name": "Steinrøys"},
+  {"slug": "sydnes", "name": "Sydnes"},
+  {"slug": "toppas", "name": "Toppås"},
+  {"slug": "utsikten", "name": "Utsikten"},
+  {"slug": "varden", "name": "Varden"},
+  {"slug": "vesthytta", "name": "Vesthytta"}
+]
