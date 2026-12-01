@@ -1,4 +1,4 @@
-# DNT-hytteovervåker
+# hytte-monitor
 
 Sjekker DNT-hyttene i `cabins.json` hvert 30. minutt og sender e-post når en natt som var booket blir ledig (f.eks. ved avbestilling).
 
