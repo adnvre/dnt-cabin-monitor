@@ -130,7 +130,7 @@ def build_email(openings: dict[str, tuple[dict, list[str]]], released: set[str] 
         else:
             lines = "\n".join(format_line(d) for d in dates)
             parts.append(f"{cabin['name']} ({len(dates)} ny(e)):\n{lines}\n{link}")
-    body = "\n".join(parts) + "\n--\nSendt automatisk av dnt-cabin-monitor (Lågøya)."
+    body = "\n".join(parts) + "\n--\nSendt automatisk av hytte-monitor (Lågøya)."
     return subject, body
 
 

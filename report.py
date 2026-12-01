@@ -101,7 +101,7 @@ def main() -> int:
 
     names = ", ".join(c["name"] for c in cabins)
     subject = f"DNT-rapport: {len(nights)} ledige helge-/helligdagsnetter – {names}"
-    body = text + "\n\n--\nSendt av dnt-cabin-monitor (manuell rapport)."
+    body = text + "\n\n--\nSendt av hytte-monitor (manuell rapport)."
     sent = monitor.send_email(subject, body)
     return 0 if sent or not os.environ.get("SMTP_HOST") else 1
 
